@@ -1,0 +1,37 @@
+version: "3.9"
+services:
+  mysql-service:
+    image: mysql:8.0
+    container_name: mysql-service
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: wigell_gym_db
+      MYSQL_USER: mohamed
+      MYSQL_PASSWORD: projectgym
+    ports: ["3307:3306"]
+    networks: [services-network]
+
+  wigell-gym:
+    build: ./wigell-gym
+    container_name: wigell-gym
+    depends_on: [mysql-service]
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      DB_myUser: myuser
+      DB_myPass: mypassword
+    ports: ["6565:6565"]
+    networks: [services-network]
+
+  wigell-gateway:
+    build: ./wigell-gateway
+    container_name: wigell-gateway
+    depends_on: [wigell-gym]
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    ports: ["4545:4545"]
+    networks: [services-network]
+
+networks:
+  services-network:
+    driver: bridge

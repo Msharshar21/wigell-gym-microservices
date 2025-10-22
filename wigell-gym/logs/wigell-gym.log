@@ -1,0 +1,45 @@
+2025-10-16T21:05:23.840Z  INFO 1 --- [wigell-gym] [main] s.w.wigell_gym.WigellGymApplication      : Starting WigellGymApplication v0.0.1-SNAPSHOT using Java 21.0.8 with PID 1 (/app/app.jar started by root in /app)
+2025-10-16T21:05:23.859Z  INFO 1 --- [wigell-gym] [main] s.w.wigell_gym.WigellGymApplication      : The following 1 profile is active: "prod"
+2025-10-16T21:05:24.869Z  INFO 1 --- [wigell-gym] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-16T21:05:24.930Z  INFO 1 --- [wigell-gym] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 3 JPA repository interfaces.
+2025-10-16T21:05:25.958Z  INFO 1 --- [wigell-gym] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 6565 (http)
+2025-10-16T21:05:25.991Z  INFO 1 --- [wigell-gym] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-16T21:05:25.993Z  INFO 1 --- [wigell-gym] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-16T21:05:26.130Z  INFO 1 --- [wigell-gym] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-16T21:05:26.133Z  INFO 1 --- [wigell-gym] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2200 ms
+2025-10-16T21:05:26.438Z  INFO 1 --- [wigell-gym] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-16T21:05:26.535Z  INFO 1 --- [wigell-gym] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-16T21:05:26.578Z  INFO 1 --- [wigell-gym] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-16T21:05:26.938Z  INFO 1 --- [wigell-gym] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-16T21:05:26.983Z  INFO 1 --- [wigell-gym] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-16T21:05:27.419Z  INFO 1 --- [wigell-gym] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1de08775
+2025-10-16T21:05:27.423Z  INFO 1 --- [wigell-gym] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-16T21:05:27.560Z  INFO 1 --- [wigell-gym] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-16T21:05:28.660Z  INFO 1 --- [wigell-gym] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-16T21:05:28.776Z  INFO 1 --- [wigell-gym] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-16T21:05:29.530Z  WARN 1 --- [wigell-gym] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-16T21:05:29.865Z  INFO 1 --- [wigell-gym] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2025-10-16T21:05:30.569Z  INFO 1 --- [wigell-gym] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 6565 (http) with context path '/'
+2025-10-16T21:05:30.598Z  INFO 1 --- [wigell-gym] [main] s.w.wigell_gym.WigellGymApplication      : Started WigellGymApplication in 7.6 seconds (process running for 9.404)
+2025-10-16T21:07:10.745Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@58ce9909 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:11.690Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@26e5888 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:13.727Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@2e449f1d (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:15.035Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1de08775 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:21.291Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1bf7bec8 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:22.097Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@3818ffe3 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:22.464Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@322e338a (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:26.692Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1409daf9 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:26.903Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4e32a58f (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T21:07:27.302Z  WARN 1 --- [wigell-gym] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@312aac4d (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2025-10-16T22:49:59.426Z  INFO 1 --- [wigell-gym] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-16T22:49:59.463Z  INFO 1 --- [wigell-gym] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-16T22:49:59.499Z  INFO 1 --- [wigell-gym] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-16T22:49:59.534Z  INFO 1 --- [wigell-gym] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-16T22:49:59.547Z  INFO 1 --- [wigell-gym] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

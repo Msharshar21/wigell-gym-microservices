@@ -1,0 +1,32 @@
+server:
+  port: 4545
+
+spring:
+  application:
+    name: wigell-gateway
+
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+  cloud:
+    gateway:
+      routes:
+        - id: wigell-gym-dev
+          uri: http://localhost:6565
+          predicates:
+            - Path=/api/wigellgym/**
+
+---
+spring:
+  config:
+    activate:
+      on-profile: docker
+  cloud:
+    gateway:
+      routes:
+        - id: wigell-gym-docker
+          uri: http://wigell-gym:6565
+          predicates:
+            - Path=/api/wigellgym/**
